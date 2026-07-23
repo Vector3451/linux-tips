@@ -1,0 +1,20 @@
+Use lsblk to list all block devices and their partitions.
+Use fdisk -l to view partition tables with details.
+Use fdisk /dev/sdX to create or modify partitions interactively.
+Use parted for GPT partition management on larger drives.
+Use mkfs.ext4 /dev/sdX1 to format a partition with ext4.
+Use mount /dev/sdX1 /mnt to mount a filesystem.
+Use umount /mnt to unmount a filesystem safely.
+Add entries to /etc/fstab for automatic mounting at boot.
+Use blkid to view UUIDs and filesystem types of partitions.
+Use df -h to check disk space usage on mounted filesystems.
+Use du -sh /path/* to find what is consuming space in a directory.
+Use ncdu for an interactive disk usage analyzer in the terminal.
+Use SMART monitoring with smartctl to predict disk failures.
+Use badblocks to scan a drive for bad sectors.
+Use mdadm to set up software RAID arrays on Linux.
+Use LVM (pvcreate, vgcreate, lvcreate) for flexible volume management.
+Use resize2fs to resize an ext2/3/4 filesystem online.
+Use tune2fs to adjust ext4 filesystem parameters like reserved blocks.
+Use fstrim / to discard unused blocks on SSDs for better performance.
+Use iostat -x 1 to monitor disk I/O performance in real time.

@@ -1,0 +1,20 @@
+Use chmod 755 for directories (rwx for owner, rx for others).
+Use chmod 644 for regular files (rw for owner, r for others).
+Use chmod +x to make a file executable.
+Use chown user:group to change file ownership.
+Use chown -R user:group /path to change ownership recursively.
+Use find . -type f -exec chmod 644 {} \; to fix permissions in bulk.
+Use getfacl to view Access Control Lists on files.
+Use setfacl -m u:user:rwx to grant specific user permissions.
+Use sudo to execute commands as root without switching user.
+Edit /etc/sudoers with visudo to safely configure sudo access.
+Use groups to see which groups a user belongs to.
+Use usermod -aG group user to add a user to a group.
+Use passwd to change a user password.
+Use umask to set default permissions for newly created files.
+Use chmod u+s to set the SUID bit (run as file owner).
+Use chmod g+s to set the SGID bit (inherit group ownership).
+Use the sticky bit (chmod +t) on shared directories to prevent deletion.
+Use ss -tuln to check for exposed network services.
+Use fail2ban to block brute-force SSH attempts automatically.
+Keep system packages updated with sudo pacman -Syu regularly.

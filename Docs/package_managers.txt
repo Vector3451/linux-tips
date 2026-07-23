@@ -1,0 +1,20 @@
+Use sudo pacman -S package to install a package on Arch Linux.
+Use sudo pacman -R package to remove a package.
+Use sudo pacman -Rns package to remove a package and its unused deps.
+Use sudo pacman -Syu to update all installed packages.
+Use sudo pacman -Ss keyword to search for packages in the repos.
+Use sudo pacman -Qi package to show info about an installed package.
+Use yay or paru for AUR (Arch User Repository) packages.
+Use yay -S package to install from the AUR.
+Use sudo pacman -Sc to clean the package cache of old versions.
+Use pacman -Q to list all installed packages on the system.
+Use pacman -Ql package to list files installed by a package.
+Use pacman -Qo /path/to/file to find which package owns a file.
+Use flatpak install flathub app to install Flatpak applications.
+Use flatpak list to see all installed Flatpak packages.
+Use flatpak update to update all Flatpak applications.
+Use flatpak uninstall app to remove a Flatpak package.
+Use yay -Qu to list packages with available updates.
+Use pacman -D --asdeps package to mark a package as a dependency.
+Use pacman -D --asexplicit package to mark it as explicitly installed.
+Always review package changes before confirming an install or removal.

@@ -1,0 +1,20 @@
+Use Ctrl+R to search your command history interactively.
+Use !! to repeat the previous command.
+Use !$ to reuse the last argument from the previous command.
+Use Ctrl+L to clear the terminal screen.
+Use history to list previous commands.
+Use alias to create command shortcuts.
+Use unalias to remove an alias.
+Use echo $SHELL to see your current shell.
+Use pwd to print the current working directory.
+Use cd - to switch to the previous directory.
+Use ~ to refer to your home directory.
+Use Tab for command and filename completion.
+Use Ctrl+A to move to the beginning of the line.
+Use Ctrl+E to move to the end of the line.
+Use Ctrl+U to delete everything before the cursor.
+Use Ctrl+K to delete everything after the cursor.
+Use Ctrl+W to delete the previous word.
+Use Ctrl+Y to paste the last killed text.
+Use exit or Ctrl+D to leave the shell.
+Quote paths containing spaces with double quotes.

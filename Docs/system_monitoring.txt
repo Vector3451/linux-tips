@@ -1,0 +1,20 @@
+Use htop for an interactive process and resource monitor.
+Use top -bn1 | head -20 for a snapshot of running processes.
+Use free -h to check RAM and swap usage.
+Use vmstat 1 to view system performance metrics every second.
+Use iostat -x 1 to monitor disk I/O in real time.
+Use dmesg -T | tail to view recent kernel messages with timestamps.
+Use journalctl -xe to view systemd logs with context.
+Use journalctl --since "1 hour ago" to filter logs by time.
+Use uptime to see system load averages and how long it has been running.
+Use lscpu to display detailed CPU architecture information.
+Use lsblk to see storage devices and their mount points.
+Use cat /proc/cpuinfo for raw CPU details.
+Use cat /proc/meminfo for raw memory statistics.
+Use nmon for a combined CPU, memory, disk, and network monitor.
+Use sar for historical system performance data collection.
+Use watch -n 1 command to repeat a command every second.
+Use glances for an all-in-one system monitoring dashboard.
+Use iftop to monitor network bandwidth per connection in real time.
+Use nethogs to see network usage grouped by process.
+Use systemctl list-units --type=service to check running services.

@@ -1,0 +1,20 @@
+Use crontab -e to edit your scheduled tasks.
+Use crontab -l to list your current cron jobs.
+Cron format: minute hour day-of-month month day-of-week command.
+Use */5 * * * * to run a command every 5 minutes.
+Use 0 * * * * to run a command at the top of every hour.
+Use 0 9 * * 1 to run a command every Monday at 9 AM.
+Use @reboot to run a command once at system startup.
+Use @daily, @weekly, @monthly as shorthand time intervals.
+Redirect cron output with >> /path/to/log 2>&1 to capture errors.
+Use systemctl list-timers to view systemd timer units.
+Systemd timers can replace most cron jobs with better logging.
+Use OnCalendar in a systemd timer unit for precise scheduling.
+Use systemd-run --on-calendar to create transient timer units.
+Use anacron for systems that are not running 24/7.
+Place scripts in /etc/cron.d/ for system-wide scheduled tasks.
+Use /etc/cron.hourly/, /etc/cron.daily/, etc. for periodic scripts.
+Use at to schedule a one-time job: echo "command" | at now + 10 minutes.
+Use atq to view pending at jobs and atrm to remove them.
+Always use full paths in cron scripts since the environment is minimal.
+Test cron scripts manually before adding them to crontab.

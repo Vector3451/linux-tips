@@ -1,0 +1,20 @@
+Use ps aux to view all running processes with details.
+Use ps aux | grep name to find a specific process.
+Use top or htop for a real-time process monitor.
+Use kill PID to send a SIGTERM (graceful shutdown) to a process.
+Use kill -9 PID to force-kill a process with SIGKILL.
+Use killall name to kill all processes by name.
+Use pkill pattern to kill processes matching a pattern.
+Use nice -n 10 command to run a command with lower priority.
+Use renice -n -p PID to change the priority of a running process.
+Use bg to send a suspended job to the background.
+Use fg to bring a background job to the foreground.
+Use jobs to list all background/suspended jobs in the current shell.
+Use nohup command & to run a process that survives shell exit.
+Use screen or tmux for persistent terminal sessions.
+Use disown to remove a job from the shell's job table.
+Use systemctl status service to check a systemd service state.
+Use systemctl start/stop/restart to manage services.
+Use journalctl -u service -f to follow logs for a service.
+Use free -h to check memory usage by processes.
+Use lsof -i to see which processes are using network connections.

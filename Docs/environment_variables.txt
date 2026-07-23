@@ -1,0 +1,20 @@
+Use export VAR=value to set an environment variable for the session.
+Use echo $VAR to display the value of an environment variable.
+Use env or printenv to list all current environment variables.
+Add export statements to ~/.zshrc or ~/.bashrc for persistent variables.
+Use unset VAR to remove an environment variable.
+Use export PATH="$PATH:/new/path" to add a directory to your PATH.
+Use which command to find where a command is located in PATH.
+Use type command to determine how a shell interprets a command.
+Use $HOME to refer to your home directory in scripts.
+Use $(command) for command substitution inside variables.
+Use export EDITOR=vim to set your default text editor.
+Use export LANG=en_US.UTF-8 to set your locale.
+Use . .env or source .env to load variables from a file.
+Use export DISPLAY=:0 when running GUI apps from a terminal.
+Use export XDG_CONFIG_HOME to override default config directories.
+Use local VAR=value inside functions to scope variables.
+Use readonly VAR to prevent a variable from being changed.
+Check /etc/environment for system-wide variable definitions.
+Use alias to set a variable only for the current shell session.
+Use export -n VAR to export a variable without its value.

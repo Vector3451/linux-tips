@@ -1,0 +1,20 @@
+Use tar -czf archive.tar.gz /path to create a gzip compressed archive.
+Use tar -xzf archive.tar.gz to extract a gzip compressed archive.
+Use tar -cjf archive.tar.bz2 /path for bzip2 compression.
+Use tar -cJf archive.tar.xz /path for xz compression (smallest size).
+Use tar -tf archive.tar.gz to list contents without extracting.
+Use tar -xzf archive.tar.gz -C /target to extract to a specific directory.
+Use zip -r archive.zip /path to create a zip archive recursively.
+Use unzip archive.zip to extract a zip file.
+Use unzip -l archive.zip to list contents of a zip file.
+Use gzip file to compress a file in place (replaces original with .gz).
+Use gunzip file.gz to decompress a gzip file.
+Use xz file to compress a file with xz (best ratio).
+Use unxz file.xz to decompress an xz file.
+Use rsync -avz source/ dest/ for efficient compressed file synchronization.
+Use rsync --delete source/ dest/ to mirror a directory exactly.
+Use rsync -avzP to show progress during transfer.
+Use dd if=/dev/sdX of=backup.img bs=4M for raw disk image backups.
+Use pigz for parallel gzip compression on multi-core systems.
+Use zstd for fast modern compression: zstd file and unzstd file.zst.
+Use tar with --exclude to skip files: tar -czf arch.tar.gz --exclude='*.log' /path.

@@ -1,0 +1,20 @@
+Use grep 'pattern' file to search for text in a file.
+Use grep -r 'pattern' /path to search recursively in a directory.
+Use grep -i to make searches case-insensitive.
+Use grep -n to show line numbers with matches.
+Use grep -c to count the number of matching lines.
+Use grep -v to invert matches and exclude patterns.
+Use sed 's/old/new/g' file to replace text in a file.
+Use sed -i 's/old/new/g' file to edit the file in place.
+Use sed -n '10,20p' file to print specific line ranges.
+Use awk '{print $1}' file to print the first column of each line.
+Use awk -F: '{print $1}' to set a custom field separator.
+Use awk '{sum+=$1} END {print sum}' to sum a column of numbers.
+Use cut -d: -f1 /etc/passwd to extract specific fields.
+Use sort file to sort lines alphabetically.
+Use sort -n file to sort lines numerically.
+Use sort -u file to sort and remove duplicate lines.
+Use uniq -c to count consecutive duplicate lines (pipe from sort first).
+Use wc -l file to count lines in a file.
+Use tr 'a-z' 'A-Z' < file to convert text to uppercase.
+Use xargs to convert piped input into command arguments.

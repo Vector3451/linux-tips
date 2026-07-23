@@ -1,0 +1,20 @@
+Use ping to test connectivity to a host.
+Use curl to fetch web content from the command line.
+Use wget to download files.
+Use ip addr to inspect network interfaces.
+Use ip route to inspect routing information.
+Use ss -tuln to view listening sockets.
+Use dig to query DNS records.
+Use host to perform simple DNS lookups.
+Use traceroute to inspect packet paths.
+Use nc (netcat) for quick TCP/UDP testing.
+Use ssh-copy-id to install SSH keys.
+Use scp to securely copy files.
+Use rsync for efficient file synchronization.
+Use hostname to view your machine name.
+Use hostname -I to list local IP addresses.
+Use whois to query domain registration.
+Use arp or ip neigh to inspect neighbor tables.
+Use tcpdump to capture packets (requires privileges).
+Use curl -I to fetch only HTTP headers.
+Prefer SSH keys over passwords.

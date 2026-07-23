@@ -1,0 +1,20 @@
+Use ssh user@host to connect to a remote machine.
+Use ssh-keygen to generate a new SSH key pair.
+Use ssh-copy-id user@host to install your public key on a remote server.
+Use ssh -p 2222 user@host to connect on a non-standard port.
+Use ~/.ssh/config to define reusable connection aliases.
+Use ControlMaster in SSH config to multiplex connections.
+Use LocalForward 8080 localhost:80 to create a local port tunnel.
+Use RemoteForward 3000 localhost:3000 for reverse port forwarding.
+Use DynamicForward 1080 to create a SOCKS proxy through SSH.
+Use ssh -N -f -L to run a tunnel in the background without a shell.
+Use ssh -J user@jumpbox user@target for ProxyJump jump host access.
+Use rsync -avz -e ssh to sync files over SSH efficiently.
+Use scp file user@host:/path for quick file transfers.
+Use ssh-agent and ssh-add to cache your passphrase in memory.
+Use StrictHostKeyChecking=auto in SSH config for safer connections.
+Use IdentityFile ~/.ssh/mykey to specify which key to use per host.
+Use ssh -L 5432:db-host:5432 tunnel to access a remote database locally.
+Use autossh to automatically restart dropped SSH tunnels.
+Use tmux or screen on the remote host for session persistence.
+Keep your SSH keys private and never share your private key file.

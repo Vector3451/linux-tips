@@ -1,0 +1,20 @@
+Use git status before committing changes.
+Use git diff to inspect uncommitted modifications.
+Use git log --oneline for a compact history.
+Use git switch to change branches.
+Use git switch -c to create and switch branches.
+Use git stash to temporarily save changes.
+Use git stash pop to restore the latest stash.
+Use git restore to discard file changes.
+Use git restore --staged to unstage files.
+Use git add -p to stage changes interactively.
+Write meaningful commit messages.
+Use git remote -v to list remotes.
+Use git fetch before merging remote work.
+Use git pull --rebase for a linear history when appropriate.
+Use git branch -vv to inspect branch tracking.
+Use git tag to list tags.
+Use .gitignore to exclude generated files.
+Review changes with git show <commit>.
+Use git blame to see who changed each line.
+Keep commits focused on one logical change.

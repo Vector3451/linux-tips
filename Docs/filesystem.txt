@@ -1,0 +1,20 @@
+Use ls -lah to view hidden files with readable sizes.
+Use tree to visualize directory structures.
+Use mkdir -p to create nested directories.
+Use rmdir to remove empty directories.
+Use rm -i to confirm before deleting files.
+Use cp -r to copy directories recursively.
+Use mv to rename files as well as move them.
+Use find . -name '*.txt' to locate files by name.
+Use locate for fast indexed file searches.
+Use stat to view detailed file metadata.
+Use du -sh to check a directory's size.
+Use df -h to view disk usage.
+Use touch to create an empty file.
+Use file to identify a file's type.
+Use ln -s to create symbolic links.
+Use chmod to change file permissions.
+Use chown to change file ownership.
+Use basename to extract a filename.
+Use dirname to extract a directory path.
+Use realpath to resolve an absolute path.

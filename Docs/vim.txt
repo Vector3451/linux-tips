@@ -1,0 +1,20 @@
+Press :w to save your file.
+Press :q to quit Vim.
+Press :wq to save and quit.
+Press :q! to quit without saving.
+Press i to enter Insert mode.
+Press Esc to return to Normal mode.
+Use /pattern to search text.
+Press n to jump to the next search result.
+Press gg to go to the first line.
+Press G to go to the last line.
+Press dd to delete a line.
+Press yy to copy a line.
+Press p to paste after the cursor.
+Press u to undo changes.
+Press Ctrl+R to redo changes.
+Use :set number to show line numbers.
+Use :help to access Vim documentation.
+Press % to jump between matching brackets.
+Use :split to split the window horizontally.
+Use :vsplit to split the window vertically.

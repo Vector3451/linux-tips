@@ -1,0 +1,20 @@
+Use alias ll='ls -la' for a detailed file listing shortcut.
+Use alias gs='git status' to check repo status quickly.
+Use alias gp='git push' to push commits faster.
+Use alias dc='docker compose' to shorten Docker commands.
+Use alias update='sudo pacman -Syu' for quick system updates.
+Use alias ..='cd ..' and ...='cd ../..' for faster navigation.
+Use alias grep='grep --color=auto' to highlight search matches.
+Use alias x='exit' for the fastest way out of a terminal.
+Use alias c='clear' to clear the screen with one key.
+Use alias ports='ss -tuln' to see open ports at a glance.
+Use alias myip='curl -s ifconfig.me' to check your public IP.
+Use alias please='sudo' when you forget the sudo prefix.
+Use unalias to remove an alias you no longer need.
+Define aliases in ~/.bashrc or ~/.zshrc so they persist across sessions.
+Use alias ..2='cd ../../' and ..3='cd ../../../' for deeper jumps.
+Use alias ls='exa --icons' or alias ls='eza --icons' for modern output.
+Use alias cat='bat' if you have bat installed for syntax-highlighted output.
+Use alias top='htop' for a better process viewer.
+Use alias du='du -sh' for human-readable directory sizes.
+Use alias path='echo $PATH | tr ":" "\n"' to view PATH entries cleanly.
