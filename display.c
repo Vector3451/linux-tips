@@ -2,6 +2,14 @@
 #include <string.h>
 #include "display.h"
 
+#define CSI     "\033["
+#define RESET   CSI "0m"
+#define CYAN    CSI "36m"
+#define CYAN_B  CSI "1;36m"
+#define WHITE_B CSI "1;37m"
+#define WHITE   CSI "0;37m"
+#define CYAN_D  CSI "0;36m"
+
 void extract_category(const char *filepath, char *category, size_t cat_size)
 {
 	const char *last_slash = strrchr(filepath, '/');
@@ -38,9 +46,10 @@ static int visible_len(const char *text)
 static void print_centered(const char *text, int width)
 {
 	int vis = visible_len(text);
+	if (vis >= width) { fputs(text, stdout); return; }
 	int pad = (width - vis) / 2;
 	int pad_right = width - vis - pad;
-	printf("\033[0m");
+	printf(RESET);
 	for (int i = 0; i < pad; i++)
 		putchar(' ');
 	printf("%s", text);
@@ -51,7 +60,7 @@ static void print_centered(const char *text, int width)
 static void print_repeated(const char *ch, int count)
 {
 	for (int i = 0; i < count; i++)
-		printf("%s", ch);
+		fputs(ch, stdout);
 }
 
 void print_tip_box(const char *category, const char *tip)
@@ -61,20 +70,20 @@ void print_tip_box(const char *category, const char *tip)
 
 	printf("\n");
 
-	printf("\033[36m");
+	printf(CYAN);
 	printf("  \u250C");
 	print_repeated("\u2500", box_width - 2);
-	printf("\u2510\033[0m\n");
+	printf("\u2510" RESET "\n");
 
-	printf("\033[36m");
-	printf("  \033[1;36m \u2502 ");
-	print_centered("\033[1;37m\033[1;36m\033[1m Linux Tip \033[0m", inner_width);
-	printf(" \033[1;36m\u2502\033[0m\n");
+	printf(CYAN);
+	printf("  " CYAN_B " \u2502 ");
+	print_centered(CYAN_B " Linux Tip " RESET, inner_width);
+	printf(" " CYAN_B "\u2502" RESET "\n");
 
-	printf("\033[36m");
-	printf("  \033[1;36m \u2502 ");
+	printf(CYAN);
+	printf("  " CYAN_B " \u2502 ");
 	print_repeated("\u2500", inner_width);
-	printf(" \033[1;36m\u2502\033[0m\n");
+	printf(" " CYAN_B "\u2502" RESET "\n");
 
 	int tip_len = strlen(tip);
 	int pos = 0;
@@ -108,34 +117,34 @@ void print_tip_box(const char *category, const char *tip)
 		int line_len = strlen(line);
 		int pad_right = inner_width - line_len;
 
-		printf("\033[36m");
-		printf("  \033[1;36m \u2502 ");
-		printf("\033[0;37m%s", line);
+		printf(CYAN);
+		printf("  " CYAN_B " \u2502 ");
+		printf(WHITE "%s", line);
 		for (int i = 0; i < pad_right; i++)
 			putchar(' ');
-		printf(" \033[1;36m\u2502\033[0m\n");
+		printf(" " CYAN_B "\u2502" RESET "\n");
 
 		pos += chunk;
 		while (pos < tip_len && tip[pos] == ' ')
 			pos++;
 	}
 
-	printf("\033[36m");
-	printf("  \033[1;36m \u2502 ");
+	printf(CYAN);
+	printf("  " CYAN_B " \u2502 ");
 	print_repeated("\u2500", inner_width);
-	printf(" \033[1;36m\u2502\033[0m\n");
+	printf(" " CYAN_B "\u2502" RESET "\n");
 
-	printf("\033[36m");
-	printf("  \033[1;36m \u2502 ");
+	printf(CYAN);
+	printf("  " CYAN_B " \u2502 ");
 	char cat_label[128];
-	snprintf(cat_label, sizeof(cat_label), "\033[0;36m\033[1mCategory: \033[1;37m%s", category);
+	snprintf(cat_label, sizeof(cat_label), CYAN_B "Category: " WHITE_B "%s", category);
 	print_centered(cat_label, inner_width);
-	printf("\033[0m \033[1;36m\u2502\033[0m\n");
+	printf(RESET " " CYAN_B "\u2502" RESET "\n");
 
-	printf("\033[36m");
-	printf("  \033[1;36m\u2514");
+	printf(CYAN);
+	printf("  " CYAN_B "\u2514");
 	print_repeated("\u2500", box_width - 2);
-	printf("\u2518\033[0m\n");
+	printf("\u2518" RESET "\n");
 
 	printf("\n");
 }

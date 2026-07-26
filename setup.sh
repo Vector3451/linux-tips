@@ -43,7 +43,7 @@ compile() {
     echo ""
     echo -e "${BOLD}[2/3]${RESET} Compiling..."
 
-    if gcc -Wall -Wextra "$SCRIPT_DIR/main.c" "$SCRIPT_DIR/display.c" -o "$BINARY" 2>&1; then
+    if gcc -Wall -Wextra -O2 -flto "$SCRIPT_DIR/main.c" "$SCRIPT_DIR/display.c" -o "$BINARY" 2>&1; then
         echo -e "${GREEN}  ✓ Compiled successfully${RESET}"
     else
         echo -e "${RED}  ✗ Compilation failed${RESET}"
